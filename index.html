@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+          body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #fff8f0;
+            color: #333;
+         }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        #header-image {
+            width: 120px;
+            height: auto;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            padding: 0;
+            background-color: #d63333;
+            margin: 0;
+        }
+
+        nav li {
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #a02020;
+            border-radius: 5px;
+        }
+
+        #menu-section {
+            padding: 20px;
+            background-color: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        #menu-section h2 {
+            text-align: center;
+            color: #d63333;
+            font-size: 2em;
+            margin-bottom: 20px;
+         }
+
+        article {
+            border-bottom: 1px solid #ddd;
+            padding: 20px 0;
+        }
+
+        article:last-child {
+            border-bottom: none;
+        }
+
+        article h3 {
+            color: #333;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        figure {
+            text-align: center;
+            margin: 0;
+        }
+
+        figure img {
+            width: 200px;
+            border-radius: 8px;
+            border: 2px solid #eee;
+        }
+
+        figcaption {
+            font-size: 1em;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        article p {
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #555;
+            background-color: #f5f5f5;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+        </style>
+        <title>Outcast Restaurant</title>
+    </head>
+    <body>
+        <header>
+            <img id="header-image" src="https://tsuihosha-shokudo.com/assets/img/logo_s_en.png" alt="Restaurant"><br>
+            <h1>Outcast Restaurant</h1>
+        </header>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#order-form">Order</a></li>
+                </ul>
+            </nav>
+            
+    <main>
+        <section id="menu-section">
+            <h2>Menu</h2>
+            <article>
+                <h3>Japanese Fried Rice</h3>
+                <figure>
+                    <img style="width: 200px;" src="https://us.oricon-group.com/upimg/detail/5000/5198/img660/Welcome-to-the-Outcasts-Restaurant-EP1%20(5).jpg" alt="fried rice">
+                    <figcaption><i>$5.99</i></figcaption>
+                </figure>
+                <p>A savory fried rice dish made with day-old rice, egg, and soy sauce, stir-fried to perfection. 
+       Options for meat includes diced chicken or pork. Also include green onions, and vegetables like peas or carrots.</p>
+            </article>
+            <br>
+            <article>
+                <h3>Tonkatsu</h3>
+                <figure>
+                    <img style="width: 200px;" src="https://64.media.tumblr.com/41cf2ef3489a51d23018230fba645c97/tumblr_owgv1bQMj01t2rr2bo1_1280.pnj" alt="tonkatsu">
+                    <figcaption><i>$7.99</i></figcaption>
+                </figure>
+                <p>Tonkatsu is a crispy, breaded and deep-fried pork cutlet, served with a tangy tonkatsu sauce. It's typically accompanied by shredded cabbage and steamed rice for a satisfying meal.</p>
+            </article>
+        </section>
+        <br>
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="" method="">
+                <div>
+                    <label for="fried-rice">Japanese Fried Rice:</label>
+                    <input type="number" id="fried-rice" name="fried-rice" min="0" value="0" required>
+                </div>
+                <br>
+                <div>
+                    <label for="tonkatsu">Tonkatsu:</label>
+                    <input type="number" id="tonkatsu" name="tonkatsu" min="0" value="0" required>
+                </div>
+                <br>
+                <p><b>SIDES</b></p>
+                <label><input type="checkbox" name="sides" value="spicy-sauce">Spicy sauce</label><br>
+                <label><input type="checkbox" name="sides" value="pickle">Pickles</label><br>
+                <label><input type="checkbox" name="sides" value="furikake">Furikake</label><br>
+                <label><input type="checkbox" name="sides" value="egg">Soft bouled egg</label>
+                <br><br>
+                
+                <p><b>Special Request</b></p>
+                <label><textarea name="special-request" rows="4" cols="40" placeholder="Let us know if you have any allergies or special instructions..."></textarea></label>
+                <br>
+                <label><input type="submit" value="Go To Checkout"></label>
+            </form>
+            <br><br>
+        </section>
+    </main>
+    <footer>
+        <p>Made with love: Silver 13<span>❤️</span></p>
+    </footer>
+    </body>
+</html>
